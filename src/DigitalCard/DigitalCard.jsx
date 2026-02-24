@@ -9,13 +9,7 @@ function DigitalCard() {
     navigator.clipboard.writeText(text);
     alert(`${text} copied to clipboard!`);
   };
-const vCard = `
-Name:Suresh Patel
-Company Name:Shreya Water Tech LLP
-Contact No:+919898406504
-Email:seapuremkt@gmail.com
-Website URL:https://digital-card-eight-mu.vercel.app/
-`;
+
   useEffect(() => {
     if (typeof document === "undefined") return;
     document.body.style.overflow = flipped ? "hidden" : "";
@@ -150,7 +144,7 @@ Website URL:https://digital-card-eight-mu.vercel.app/
           </div>
           <div className="relative">
             <div className="p-4 bg-blue-50 rounded-xl shadow-lg">
-             <QRCodeCanvas value={vCard} size={140} />
+              <QRCodeCanvas value="https://shreya-water-tech-llp.vercel.app/" size={140} />
             </div>
           </div>
         </div>
@@ -169,7 +163,7 @@ Website URL:https://digital-card-eight-mu.vercel.app/
             >
               <h2 className="text-2xl sm:text-3xl text-blue-900 font-bold mb-4 text-center">Scan to Connect</h2>
               <div className="relative p-4 bg-blue-50 rounded-2xl shadow-2xl flex justify-center items-center overflow-hidden" style={{ minHeight: 220 }}>
-                 <QRCodeCanvas value={vCard} size={220} />
+                <QRCodeCanvas value="https://shreya-water-tech-llp.vercel.app/" size={220} />
                 <div className="absolute left-0 w-full h-[4px] bg-blue-500" style={{ top: 0, animation: 'scan 2s linear infinite' }}></div>
               </div>
               <div className="flex justify-center mt-4">
