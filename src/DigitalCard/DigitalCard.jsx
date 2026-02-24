@@ -164,7 +164,7 @@ function DigitalCard() {
               <h2 className="text-2xl sm:text-3xl text-blue-900 font-bold mb-4 text-center">Scan to Connect</h2>
               <div className="relative p-4 bg-blue-50 rounded-2xl shadow-2xl flex justify-center items-center overflow-hidden" style={{ minHeight: 220 }}>
                 <QRCodeCanvas value="https://shreya-water-tech-llp.vercel.app/" size={220} />
-                <div className="absolute left-0 w-full h-[4px] bg-blue-500" style={{ top: 0, animation: 'scan 2s linear infinite' }}></div>
+                {/* <div className="absolute left-0 w-full h-[4px] bg-blue-500" style={{ top: 0, animation: 'scan 2s linear infinite' }}></div> */}
               </div>
               <div className="flex justify-center mt-4">
                 <button onClick={() => setFlipped(false)} className="px-6 py-3 rounded-xl bg-blue-500 hover:bg-blue-600 text-white font-semibold transition">Close</button>
